@@ -15,7 +15,7 @@ in
     ../../modules/pi-coding-agent.nix
   ];
 
-  home.packages = with pkgs; [
+  home.packages = (with pkgs; [
     calibre
     deadbeef
     ffmpeg-full
@@ -27,7 +27,8 @@ in
     prismlauncher
     ungoogled-chromium
     uv
-    vesktop
+  ]) ++ [
+    pkgsUnstable.vesktop
   ];
 
   home.language.base = "ko_KR.UTF-8";
