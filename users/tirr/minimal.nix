@@ -38,8 +38,8 @@ in
 
     defaultCommand = "fd --color=always --type f --hidden --follow";
     defaultOptions = [ "--ansi" "--height 40%" ];
-    changeDirWidgetCommand = "fd --color=always --type t --hidden --follow";
-    fileWidgetCommand = defaultCommand;
+    changeDirWidget.command = "fd --color=always --type t --hidden --follow";
+    fileWidget.command = defaultCommand;
   };
 
   programs.git = {

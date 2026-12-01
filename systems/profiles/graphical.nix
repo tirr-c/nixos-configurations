@@ -36,16 +36,11 @@
 
     font = "${pkgs.pretendard}/share/fonts/opentype/Pretendard-Regular.otf";
   };
-  boot.consoleLogLevel = 0;
-  boot.initrd.verbose = false;
+  boot.consoleLogLevel = 3;
   boot.kernelParams = [
     "quiet"
-    "splash"
-    "boot.shell_on_fail"
-    "loglevel=3"
-    "rd.systemd.show_status=false"
     "rd.udev.log_level=3"
-    "udev.log_priority=3"
+    "rd.systemd.show_status=auto"
   ];
   boot.loader.timeout = 0;
 }

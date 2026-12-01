@@ -15,7 +15,6 @@
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.initrd.systemd.enable = true;
 
   networking.hostId = "64c32bc3";
   networking.useNetworkd = true;

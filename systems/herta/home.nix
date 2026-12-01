@@ -12,7 +12,6 @@ in
   imports = [
     ../../users/tirr/config.nix
     ../../users/tirr/pi
-    ../../modules/pi-coding-agent.nix
   ];
 
   home.packages = (with pkgs; [

@@ -5,16 +5,13 @@ let
     system = pkgs.stdenv.hostPlatform.system;
   };
 
-  pi-coding-agent = pkgsUnstable.pi-coding-agent.override {
-    inherit (pkgs) buildNpmPackage;
-  };
+  pi-coding-agent = pkgsUnstable.pi-coding-agent;
 in
 
 {
   imports = [
     ../../users/tirr/minimal.nix
     ../../users/tirr/pi
-    ../../modules/pi-coding-agent.nix
   ];
 
   home.packages = with pkgs; [

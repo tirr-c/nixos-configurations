@@ -1,5 +1,9 @@
 { config, pkgs, lib, ... }:
 
+let
+  inherit (pkgs.stdenv.hostPlatform) isDarwin;
+in
+
 {
   imports = [
     ./minimal.nix
@@ -15,7 +19,7 @@
     p7zip
     ty
     uv
-  ] ++ lib.optionals (!pkgs.stdenv.isDarwin) (with pkgs; [
+  ] ++ lib.optionals (!isDarwin) (with pkgs; [
     mosh
   ]);
 

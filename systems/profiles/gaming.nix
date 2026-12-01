@@ -2,7 +2,6 @@
 
 {
   imports = [
-    inputs.aagl.nixosModules.default
   ];
 
   nix.settings = {
@@ -32,8 +31,6 @@
     enable = true;
     capSysNice = true;
   };
-
-  programs.honkers-railway-launcher.enable = true;
 
   environment.systemPackages = with pkgs; [
     gamemode
