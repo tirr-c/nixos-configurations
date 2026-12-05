@@ -5,11 +5,14 @@
     ../profiles/base.nix
     ../profiles/nvidia.nix
     ../profiles/cache-substitute.nix
-    ./hardware-configuration.nix
-    ./disks.nix
-    ./users.nix
+
     ./agenix.nix
+    ./disks.nix
+    ./hardware-configuration.nix
+    ./users.nix
   ];
+
+  networking.hostName = "yvonne";
 
   nixpkgs.config.allowUnfree = true;
   nixpkgs.config.cudaSupport = true;

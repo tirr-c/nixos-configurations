@@ -5,15 +5,17 @@
     inputs.nixos-hardware.nixosModules.raspberry-pi-4
 
     ../profiles/base.nix
-    ./hardware-configuration.nix
-    ./disks.nix
-    ./users.nix
-    ./agenix.nix
 
     ./acme.nix
+    ./agenix.nix
     ./caddy.nix
+    ./disks.nix
+    ./hardware-configuration.nix
     ./headscale
+    ./users.nix
   ];
+
+  networking.hostName = "himari";
 
   hardware.enableRedistributableFirmware = true;
 

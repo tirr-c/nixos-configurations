@@ -13,6 +13,8 @@
     ./zrepl.nix
   ];
 
+  networking.hostName = "plachta";
+
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
 

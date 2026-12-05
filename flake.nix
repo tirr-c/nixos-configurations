@@ -26,11 +26,6 @@
       url = "github:tirr-c/misskey?ref=develop";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    pi = {
-      url = "github:earendil-works/pi?ref=stable";
-      inputs.nixpkgs.follows = "nixpkgs";
-      inputs.nixpkgs-darwin-x64.follows = "";
-    };
     frostracker = {
       url = "git+https://github.com/ektnzpt1080/frosthaven-tracker.git";
       flake = false;
@@ -41,41 +36,32 @@
     let
       overlays = import ./overlays inputs;
 
-      commonSpecialArgs = {
+      specialArgs = {
         inherit inputs;
       };
 
       nixosConfigurations = {
-        herta = nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
-
-          specialArgs = {
-            host = "herta";
-          } // commonSpecialArgs;
-
-          modules = [
-            ./systems/herta
-          ];
-        };
-
         chihiro = nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
-
-          specialArgs = {
-            host = "chihiro";
-          } // commonSpecialArgs;
+          inherit specialArgs;
 
           modules = [
             ./systems/chihiro
           ];
         };
 
+        herta = nixpkgs.lib.nixosSystem {
+          system = "x86_64-linux";
+          inherit specialArgs;
+
+          modules = [
+            ./systems/herta
+          ];
+        };
+
         himari = nixpkgs.lib.nixosSystem {
           system = "aarch64-linux";
-
-          specialArgs = {
-            host = "himari";
-          } // commonSpecialArgs;
+          inherit specialArgs;
 
           modules = [
             ./systems/himari
@@ -84,10 +70,7 @@
 
         perlica = nixpkgs.lib.nixosSystem {
           system = "aarch64-linux";
-
-          specialArgs = {
-            host = "perlica";
-          } // commonSpecialArgs;
+          inherit specialArgs;
 
           modules = [
             ./systems/perlica
@@ -96,50 +79,37 @@
 
         plachta = nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
-
-          specialArgs = {
-            host = "plachta";
-          } // commonSpecialArgs;
+          inherit specialArgs;
 
           modules = [
             ./systems/plachta
           ];
         };
 
-        xaihi = nixpkgs.lib.nixosSystem {
-          system = "x86_64-linux";
-
-          specialArgs = {
-            host = "xaihi";
-          } // commonSpecialArgs;
+        sophie = nixpkgs.lib.nixosSystem {
+          system = "aarch64-linux";
+          inherit specialArgs;
 
           modules = [
-            ./modules/out-of-your-element
+            ./systems/sophie
+          ];
+        };
+
+        xaihi = nixpkgs.lib.nixosSystem {
+          system = "x86_64-linux";
+          inherit specialArgs;
+
+          modules = [
             ./systems/xaihi
           ];
         };
 
         yvonne = nixpkgs.lib.nixosSystem {
           system = "x86_64-linux";
-
-          specialArgs = {
-            host = "yvonne";
-          } // commonSpecialArgs;
+          inherit specialArgs;
 
           modules = [
             ./systems/yvonne
-          ];
-        };
-
-        sophie = nixpkgs.lib.nixosSystem {
-          system = "aarch64-linux";
-
-          specialArgs = {
-            host = "";
-          } // commonSpecialArgs;
-
-          modules = [
-            ./systems/sophie
           ];
         };
       };

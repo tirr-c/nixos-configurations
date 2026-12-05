@@ -19,15 +19,14 @@
     ./vm.nix
   ];
 
+  networking.hostName = "herta";
+
+  nixpkgs.config.allowUnfree = true;
   nixpkgs.overlays = with inputs.self.overlays; [
     libjxl-dev
     p7zip-default-unfree
     libdispatch-disable-swift
   ];
-
-  nixpkgs.config = {
-    allowUnfree = true;
-  };
 
   boot.kernelPackages = lib.mkForce pkgs.linuxPackages_latest;
 

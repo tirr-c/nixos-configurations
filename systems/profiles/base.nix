@@ -1,4 +1,4 @@
-{ inputs, host, lib, pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 {
   imports = [
@@ -30,13 +30,12 @@
     clean = {
       enable = true;
       dates = "weekly";
-      extraArgs = "--keep 10 --keep-since 7d";
+      extraArgs = "--keep 5 --keep-since 7d";
     };
   };
 
-  boot.loader.systemd-boot.configurationLimit = 10;
+  boot.loader.limine.maxGenerations = 5;
+  boot.loader.systemd-boot.configurationLimit = 5;
 
-  networking.hostName = lib.mkDefault host;
-
-  environment.systemPackages = lib.mkAfter [ pkgs.cachix ];
+  environment.systemPackages = [pkgs.cachix];
 }

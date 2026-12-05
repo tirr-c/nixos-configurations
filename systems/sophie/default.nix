@@ -3,11 +3,11 @@
 {
   imports = [
     ../profiles/base.nix
-    ./hardware-configuration.nix
-    ./users.nix
-    ./agenix.nix
 
+    ./agenix.nix
+    ./hardware-configuration.nix
     ./misskey
+    ./users.nix
   ];
 
   time.timeZone = "Asia/Seoul";

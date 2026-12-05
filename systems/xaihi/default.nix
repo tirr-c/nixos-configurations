@@ -2,18 +2,23 @@
 
 {
   imports = [
+    ../../modules/out-of-your-element
+
     ../profiles/base.nix
     ../profiles/cache-substitute.nix
-    ./hardware-configuration.nix
-    ./disks.nix
-    ./caddy.nix
-    ./matrix.nix
-    ./users.nix
-    ./prometheus.nix
-    ./grafana.nix
-    ./forgejo.nix
+
     ./agenix.nix
+    ./caddy.nix
+    ./disks.nix
+    ./forgejo.nix
+    ./grafana.nix
+    ./hardware-configuration.nix
+    ./matrix.nix
+    ./prometheus.nix
+    ./users.nix
   ];
+
+  networking.hostName = "xaihi";
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;

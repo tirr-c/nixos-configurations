@@ -1,4 +1,4 @@
-{ config, lib, ... }:
+{ config, ... }:
 
 let
   sbctl = config.boot.loader.limine.secureBoot.sbctl;
@@ -15,7 +15,6 @@ in
 
     secureBoot.enable = true;
 
-    maxGenerations = 5;
     resolution = "3840x2160x32";
 
     extraEntries = ''
@@ -25,7 +24,7 @@ in
 '';
   };
 
-  boot.loader.timeout = lib.mkForce 10;
+  boot.loader.timeout = 10;
 
   environment.systemPackages = [
     sbctl

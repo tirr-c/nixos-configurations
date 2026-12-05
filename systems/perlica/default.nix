@@ -6,12 +6,15 @@
 
     ../profiles/base.nix
     ../profiles/cache-substitute.nix
-    ./hardware-configuration.nix
+
+    ./agenix.nix
     ./disks.nix
+    ./hardware-configuration.nix
     ./networking.nix
     ./users.nix
-    ./agenix.nix
   ];
+
+  networking.hostName = "perlica";
 
   hardware.enableRedistributableFirmware = true;
 

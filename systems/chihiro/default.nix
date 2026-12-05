@@ -11,26 +11,26 @@
     ../profiles/gaming.nix
     ../profiles/fonts.nix
     ../profiles/sunshine.nix
-    ./hardware-configuration.nix
-    ./disks.nix
-    ./users.nix
-    ./agenix.nix
 
     ./acme.nix
+    ./agenix.nix
+    ./disks.nix
     ./caddy.nix
     ./calibre.nix
     ./frostracker.nix
+    ./hardware-configuration.nix
     ./immich.nix
     ./keycloak.nix
     ./nocodb
     ./outline.nix
     ./papermc.nix
+    ./users.nix
     ./zrepl.nix
   ];
 
-  nixpkgs.config.allowUnfree = true;
-
   networking.hostName = "chihiro";
+
+  nixpkgs.config.allowUnfree = true;
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;

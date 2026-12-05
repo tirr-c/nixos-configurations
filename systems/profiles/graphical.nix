@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 
 {
   hardware.graphics = {
@@ -42,5 +42,5 @@
     "rd.udev.log_level=3"
     "rd.systemd.show_status=auto"
   ];
-  boot.loader.timeout = 0;
+  boot.loader.timeout = lib.mkDefault 0;
 }
