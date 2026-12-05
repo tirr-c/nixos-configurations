@@ -110,15 +110,17 @@ in
   programs.ssh.enable = true;
   programs.ssh.enableDefaultConfig = false;
   programs.ssh.settings = {
+    "*" = {
+      IdentityFile = [
+        "~/.ssh/id_mldsa44_ed25519"
+        "~/.ssh/id_ed25519"
+      ];
+    };
+
     "plachta-tirrsmb" = {
       User = "tirrsmb";
       HostName = "plachta.tirr.local";
-      IdentityFile = "${config.home.homeDirectory}/.ssh/tirrsmb";
-    };
-
-    "lydie.mitir.social suelle.mitir.social" = {
-      User = "ec2-user";
-      IdentityAgent = "${config.home.homeDirectory}/.1password/agent.sock";
+      IdentityFile = "~/.ssh/tirrsmb";
     };
   };
 
