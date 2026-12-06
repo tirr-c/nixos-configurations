@@ -7,7 +7,7 @@
 
     dnsProvider = "cloudflare";
     credentialFiles = {
-      CF_DNS_API_TOKEN_FILE = config.age.secrets."cloudflare-token-tirr.network".path;
+      CF_DNS_API_TOKEN_FILE = config.age.secrets.cloudflare-token.path;
     };
   };
 }
