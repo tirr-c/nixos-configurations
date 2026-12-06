@@ -18,6 +18,7 @@ in
     calibre
     deadbeef
     ffmpeg-full
+    google-cloud-sdk
     jetbrains.idea
     krita
     libjxl-dev
