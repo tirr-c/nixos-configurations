@@ -5,6 +5,7 @@
     ../../modules/frostracker
     ../../modules/nocodb
 
+    ../profiles/amd.nix
     ../profiles/base.nix
     ../profiles/graphical.nix
     ../profiles/nvidia.nix

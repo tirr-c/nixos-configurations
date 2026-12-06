@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ../profiles/amd.nix
     ../profiles/base.nix
     ../profiles/cache-substitute.nix
     ../profiles/fonts.nix
@@ -43,8 +44,6 @@
     name = "eno1";
     networkConfig.UseDomains = "yes";
   };
-
-  hardware.enableRedistributableFirmware = true;
 
   hardware.bluetooth.enable = true;
 
