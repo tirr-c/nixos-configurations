@@ -6,14 +6,14 @@
       defaultProvider = "openai-codex";
       defaultModel = "gpt-6.2-sol";
       enabledModels = [
-        "openai-codex/gpt-6.2-astra"
+        "openai-codex/gpt-6.3-astra"
         "openai-codex/gpt-6.2-sol"
         "openai-codex/gpt-6.1-terra"
         "openai-codex/gpt-6-luna"
         "google-vertex/gemini-4-neon"
       ];
       modelThinkingLevels = {
-        "openai-codex/gpt-6.2-astra" = "medium";
+        "openai-codex/gpt-6.3-astra" = "medium";
         "openai-codex/gpt-6.2-sol" = "high";
         "openai-codex/gpt-6.1-terra" = "high";
         "openai-codex/gpt-6-luna" = "xhigh";
