@@ -225,11 +225,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795537297,
-        "narHash": "sha256-+Q8TZdPyO5umAApsMxV4eVYqC/8Jx4KUPB8XQSx2epg=",
+        "lastModified": 1797153332,
+        "narHash": "sha256-ozJio87iRFwtaRPd9y649UQT7aoegZ45J2g1Kn7+bFw=",
         "owner": "tirr-c",
         "repo": "misskey",
-        "rev": "8b1c50638d9a6c564ba4c0033c5fceef0c109989",
+        "rev": "c4525cec65fe346e6322772006ed2f6b6c1527d5",
         "type": "github"
       },
       "original": {
