@@ -1,11 +1,9 @@
-{ inputs, ... }:
+{ ... }:
 
 {
   imports = [
-    inputs.nixos-hardware.nixosModules.raspberry-pi-4
-
     ../profiles/base.nix
-    ../profiles/cache-substitute.nix
+    ../profiles/rpi4-cross-kernel.nix
 
     ./agenix.nix
     ./disks.nix
