@@ -196,6 +196,24 @@
         "type": "github"
       }
     },
+    "meltype": {
+      "inputs": {
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1797597491,
+        "narHash": "sha256-5cDxiYArAtcqVwvkMQCwNIr1kV4lXHq5Fe422ortdZ0=",
+        "owner": "meltype",
+        "repo": "Meltype",
+        "rev": "685d486e34df47dedb5620dcca66f99f4893ccc7",
+        "type": "github"
+      },
+      "original": {
+        "owner": "meltype",
+        "repo": "Meltype",
+        "type": "github"
+      }
+    },
     "misskey": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -241,16 +259,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797538450,
-        "narHash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d33083e70a19ddc785e800fe616d5458c4651efb",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.11",
+        "ref": "nixos-unstable",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -267,6 +285,22 @@
       "original": {
         "owner": "NixOS",
         "ref": "nixos-unstable-small",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1797538450,
+        "narHash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "d33083e70a19ddc785e800fe616d5458c4651efb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -300,9 +334,10 @@
         "agenix-rekey": "agenix-rekey",
         "frostracker": "frostracker",
         "home-manager": "home-manager",
+        "meltype": "meltype",
         "misskey": "misskey",
         "nixos-hardware": "nixos-hardware",
-        "nixpkgs": "nixpkgs",
+        "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable"
       }
     },
