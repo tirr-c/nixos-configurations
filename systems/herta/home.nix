@@ -19,7 +19,7 @@ in
     deadbeef
     ffmpeg-full
     google-cloud-sdk
-    jetbrains.idea
+    intellij-idea
     krita
     libjxl-dev
     loupe
