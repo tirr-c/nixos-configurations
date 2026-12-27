@@ -49,11 +49,6 @@
 
   hardware.bluetooth.enable = true;
 
-  hardware.display.outputs."DP-3" = {
-    mode = "e";
-    edid = "acer-xv273k-dp1";
-  };
-
   time.timeZone = "Asia/Seoul";
 
   i18n.defaultLocale = "ko_KR.UTF-8";
