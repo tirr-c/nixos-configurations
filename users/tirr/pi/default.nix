@@ -40,7 +40,7 @@
       ];
     };
 
-    context = ./context.md;
+    context = builtins.readFile ./context.md;
 
     keybindings =
       let
