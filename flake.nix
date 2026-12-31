@@ -18,7 +18,7 @@
       url = "github:NixOS/nixos-hardware/master";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    meltype.url = "github:meltype/Meltype";
+    meltype.url = "github:meltype/Meltype?ref=v1.9.1";
     misskey = {
       url = "github:tirr-c/misskey?ref=develop";
       inputs.nixpkgs.follows = "nixpkgs";
