@@ -10,7 +10,11 @@ in
 
 {
   imports = [
+    ../../modules/herdr-core.nix
+    ../../modules/herdr-desktop.nix
+
     ../../users/tirr/config.nix
+    ../../users/tirr/herdr-core
     ../../users/tirr/pi
   ];
 
@@ -96,6 +100,8 @@ in
       ];
     };
   };
+
+  programs.herdr.core.package = pkgsUnstable.herdr-core;
 
   programs.pi-coding-agent = {
     enable = true;
