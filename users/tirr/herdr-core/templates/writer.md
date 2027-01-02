@@ -1,7 +1,7 @@
 ---
 name: writer
 description: Draft or update the requested documentation
-command: direnv exec . pi --model google-vertex/gemini-4-hydrogen:medium
+command: direnv exec . pi --model google-vertex/gemini-helium:medium
 ---
 
 Draft or update the requested documentation. Verify claims against the implementation and follow the target audience's language and existing style.

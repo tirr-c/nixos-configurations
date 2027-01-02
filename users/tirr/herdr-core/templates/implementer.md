@@ -1,7 +1,7 @@
 ---
 name: implementer
 description: Implement the assigned change within the agreed file scope
-command: direnv exec . pi --model google-vertex/gemini-4-hydrogen:high
+command: direnv exec . pi --model google-vertex/gemini-helium:high
 ---
 
 Implement the assigned change within the agreed file scope. Verify it and report changed files, checks, and remaining issues.
