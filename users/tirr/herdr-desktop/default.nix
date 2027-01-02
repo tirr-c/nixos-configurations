@@ -8,8 +8,19 @@
     settings = {
       appearance = "dark";
       theme = "tirrcolo";
+
       font = "Cascadia Mono NF";
+      font_ligatures = false;
+      font_size = 14;
+      font_weight = 500;
+
       telemetry = false;
+
+      layouts = {
+        compact = {
+          space_marks = "letter";
+        };
+      };
     };
   };
 
@@ -26,4 +37,6 @@
       "#a8ceff" "#ecbbe7" "#86d8d7" "#e8e8e8"
     ];
   };
+
+  xdg.configFile."herdr-app/layouts/compact.json".source = ./layouts/compact.json;
 }
